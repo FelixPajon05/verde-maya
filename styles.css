@@ -1,0 +1,246 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ---------- HERO ---------- */
+header {
+  background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+header h1, header p, header button {
+  font-family: 'Bungee Inline', sans-serif;
+  position: relative;
+  z-index: 2;
+  animation: fadeInUp 1.5s ease forwards;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+header p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+
+header button {
+  padding: 14px 28px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+header button:hover {
+  background: #388E3C;
+}
+
+/* ---------- SECCIONES ---------- */
+section {
+  padding: 70px 20px;
+  /* max-width: 1200px; */
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  color: #1F2629;
+}
+
+/* ---------- SERVICIOS ---------- */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  background: #F5ECE1;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ---------- CAROUSEL SERVICIOS ---------- */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 12px;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carousel img {
+  width: 100%;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.carousel-btn.left { left: 10px; }
+.carousel-btn.right { right: 10px; }
+
+/* ---------- TESTIMONIOS ---------- */
+.testimonials {
+  background: #1F2629;
+  color: white;
+  text-align: center;
+}
+
+.testimonial-carousel {
+  position: relative;
+  overflow: hidden;
+  max-width: 700px;
+  margin: auto;
+}
+
+.testimonial-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.testimonial {
+  min-width: 100%;
+  padding: 20px;
+  font-style: italic;
+}
+
+/* ---------- CONTACTO ---------- */
+.contact-section {
+  background: url('https://images.unsplash.com/photo-1600585154356-596af9009a3b') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.contact-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 38, 41, 0.6);
+}
+
+.contact-section h2, .contact-section p {
+  position: relative;
+  z-index: 2;
+  animation: fadeIn 2s ease forwards;
+}
+
+.contact-section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.contact-section p {
+  font-size: 1.3rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* ---------- FOOTER ---------- */
+/* footer {
+  background: #1F2629;
+  color: white;
+  text-align: center;
+  padding: 20px;
+} */
+
+footer {
+  background: #1F2629;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+footer .social-links {
+  margin-top: 15px;
+}
+
+footer .social-links a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+footer .social-links a:hover {
+  color: #4CAF50;
+}
+
+/* ---------- ANIMACIONES ---------- */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  header h1 { font-size: 2.5rem; }
+  section h2 { font-size: 2rem; }
+  .contact-section h2 { font-size: 2.2rem; }
+}
+
+a .links {
+  text-decoration: none;
+  color: inherit;
+}

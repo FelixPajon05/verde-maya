@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verde Maya - Jardinería y Paisajismo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- HERO -->
+  <header>
+    <h1>Verde Maya</h1>
+    <p>Jardinería y Paisajismo en Mérida</p>
+    <button onclick="scrollToSection('servicios')">Descubre Más</button>
+  </header>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" style="background:#F5ECE1;">
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>Diseño de Jardines</h3>
+        <p>Creamos jardines únicos que reflejan tu estilo y armonizan con tu hogar.</p>
+      </div>
+      <div class="service-card">
+        <h3>Mantenimiento</h3>
+        <p>Poda, riego y cuidado especializado para mantener tu jardín siempre vivo.</p>
+      </div>
+      <div class="service-card">
+        <h3>Instalación de Césped</h3>
+        <p>Colocación profesional de pasto natural y sintético de alta calidad.</p>
+      </div>
+    </div>
+
+    <!-- Carousel de imágenes -->
+    <div class="carousel">
+      <button class="carousel-btn left" onclick="moveCarousel(-1)">&#10094;</button>
+      <div class="carousel-track" id="carouselTrack">
+        <img src="./assets/poda_cesped.jpg" alt="Servicio 1">
+        <img src="./assets/disenio_jardin.jpg" alt="Servicio 2">
+        <img src="./assets/instalacion_cesped.jpg" alt="Servicio 3">
+      </div>
+      <button class="carousel-btn right" onclick="moveCarousel(1)">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="testimonials">
+    <h2 style="color: white;">Lo Que Dicen Nuestros Clientes</h2>
+    <div class="testimonial-carousel">
+      <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial">"Muy profesionales, puntuales y con gran atención al detalle." - <strong>Eduardo Loyola</strong></div>
+        <div class="testimonial">"Transformaron mi jardín en un oasis de paz. ¡Increíble trabajo!" - <strong>Ernesto Z.</strong></div>
+        <div class="testimonial">"Mi casa ahora tiene un jardín espectacular, justo lo que soñaba." - <strong>Francisco Saldaña</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact-section">
+    <h2>Transforma Tu Espacio Exterior</h2>
+    <p>
+      Descubre el arte de la jardinería y el paisajismo con expertos locales que entienden la esencia única de Mérida.  
+      Creamos el oasis perfecto para tu hogar.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+     <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Verde Maya | Jardinería y Paisajismo en Mérida</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com/profile.php?id=61579335041269" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <!-- <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a> -->
+      <a href="https://wa.me/529995536456" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+        <p class="credits">Diseñada y desarrollada por <strong><a class="link" href="https://felixpajon05.github.io/portfolio/" target="_blank">Félix Pajón</a></strong></p>
+  </footer>
+
+  <!-- FONT AWESOME -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script> -->
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
